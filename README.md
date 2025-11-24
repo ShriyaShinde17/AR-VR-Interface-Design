@@ -42,6 +42,5 @@ Intuitive navigation between modes (Home → AR → VR)
 Consistent spacing, alignment, and visual hierarchy
 Smooth animations for immersive transitions
 
-Figma Link- https://www.figma.com/design/kd0KDtZ5vi0hQEJiBG1Am3/Untitled?node-id=0-1&t=ZptOJPmYZsPO5zlz-1
-Prototype Link- https://www.figma.com/proto/kd0KDtZ5vi0hQEJiBG1Am3/Untitled?node-id=0-3&p=f&t=AHaCE40MMAxkZEt1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A3
-
+Figma Link- https://www.figma.com/design/kd0KDtZ5vi0hQEJiBG1Am3/AR-VR-Interface-Design?node-id=0-1&t=CcpDeN4eqeL8nmIz-1
+Prototype Link- https://www.figma.com/proto/kd0KDtZ5vi0hQEJiBG1Am3/AR-VR-Interface-Design?node-id=0-3&p=f&t=hPeyHcCUVnmj6ik8-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A3
